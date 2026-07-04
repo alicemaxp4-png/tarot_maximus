@@ -21,6 +21,10 @@ export interface TarotCard {
 
 export const DECK: TarotCard[] = rawDeck as TarotCard[];
 
+export function imageForCard(card: TarotCard): string {
+  return `${import.meta.env.BASE_URL}cards/${card.id}.webp`;
+}
+
 export interface DrawnCard {
   card: TarotCard;
   orientation: Orientation;
