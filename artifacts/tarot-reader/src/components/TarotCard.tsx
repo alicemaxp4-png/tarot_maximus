@@ -42,11 +42,11 @@ export function TarotCard({ drawnCard, isFlipped, delay = 0 }: TarotCardProps) {
         >
           {drawnCard && (
             <>
-              <div className="relative flex-1 min-h-0 rounded-lg overflow-hidden border border-primary/20">
+              <div className="relative flex-1 min-h-0 rounded-lg overflow-hidden border border-primary/20 bg-background flex items-center justify-center">
                 <img
                   src={imageForCard(drawnCard.card)}
                   alt={`${drawnCard.card.name} (${isReversed ? "reversed" : "upright"})`}
-                  className={`w-full h-full object-cover transition-transform duration-700 ${isReversed ? "rotate-180" : ""}`}
+                  className={`w-full h-full object-contain transition-transform duration-700 ${isReversed ? "rotate-180" : ""}`}
                   draggable={false}
                 />
               </div>
