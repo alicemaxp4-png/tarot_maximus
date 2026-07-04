@@ -67,7 +67,10 @@ export function ReadingQuestion() {
             <p className="text-muted-foreground text-lg">
               Hold a specific inquiry in your mind. Write it down to focus your intent, then draw three cards to explore its past context, present reality, and future potential.
             </p>
-            
+            <p className="text-primary/80 font-serif italic text-base">
+              The cards tell you exactly what you've asked. And it's never "yes" or "no". Ask wisely.
+            </p>
+
             <div className="space-y-6 pt-6">
               <Textarea 
                 placeholder="What do I need to know about..."

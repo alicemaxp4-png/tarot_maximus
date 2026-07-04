@@ -6,15 +6,16 @@ interface TarotCardProps {
   drawnCard?: DrawnCard;
   isFlipped: boolean;
   delay?: number;
+  onClick?: () => void;
 }
 
-export function TarotCard({ drawnCard, isFlipped, delay = 0 }: TarotCardProps) {
+export function TarotCard({ drawnCard, isFlipped, delay = 0, onClick }: TarotCardProps) {
   const isReversed = drawnCard?.orientation === "reversed";
 
   return (
     <div className="relative w-[220px] h-[360px] perspective-1000 group">
       <motion.div
-        className="w-full h-full relative preserve-3d cursor-pointer"
+        className={`w-full h-full relative preserve-3d ${onClick ? "cursor-pointer" : ""}`}
         initial={false}
         animate={{ rotateY: isFlipped ? 180 : 0 }}
         transition={{ 
@@ -24,6 +25,7 @@ export function TarotCard({ drawnCard, isFlipped, delay = 0 }: TarotCardProps) {
           damping: 15,
           delay 
         }}
+        onClick={onClick}
       >
         {/* Card Back */}
         <div className="absolute inset-0 w-full h-full backface-hidden rounded-xl border border-primary/30 bg-card overflow-hidden flex flex-col items-center justify-center p-4 shadow-lg">

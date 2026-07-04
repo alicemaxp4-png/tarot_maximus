@@ -7,38 +7,67 @@ import { TarotCard } from "../components/TarotCard";
 import { Button } from "@/components/ui/button";
 import { Loader2, ArrowLeft } from "lucide-react";
 
+const POSITION_LABELS = ["Past", "Present", "Future"];
+
 export function ReadingSpread() {
-  const [step, setStep] = useState<"intro" | "drawing" | "interpreting" | "result">("intro");
+  const [step, setStep] = useState<"intro" | "drawing" | "revealing" | "interpreting" | "result">("intro");
   const [drawn, setDrawn] = useState<DrawnCard[]>([]);
+  const [revealed, setRevealed] = useState<boolean[]>([false, false, false]);
+  const [hint, setHint] = useState<{ index: number; text: string } | null>(null);
   const interpret = useInterpretReading();
+
+  const runInterpretation = (cards: DrawnCard[]) => {
+    setStep("interpreting");
+    interpret.mutate({
+      data: {
+        readingType: "past-present-future",
+        cards: cards.map((c, i) => ({
+          name: c.card.name,
+          arcana: c.card.arcana,
+          orientation: c.orientation,
+          position: i === 0 ? "past" : i === 1 ? "present" : "future",
+          keywords: meaningFor(c).keywords,
+          summary: meaningFor(c).summary
+        }))
+      }
+    }, {
+      onSuccess: () => setStep("result"),
+      onError: () => setStep("result")
+    });
+  };
 
   const startDraw = () => {
     setStep("drawing");
     const cards = drawCards(3);
-    
+
     setTimeout(() => {
       setDrawn(cards);
-      
-      setTimeout(() => {
-        setStep("interpreting");
-        interpret.mutate({
-          data: {
-            readingType: "past-present-future",
-            cards: cards.map((c, i) => ({
-              name: c.card.name,
-              arcana: c.card.arcana,
-              orientation: c.orientation,
-              position: i === 0 ? "past" : i === 1 ? "present" : "future",
-              keywords: meaningFor(c).keywords,
-              summary: meaningFor(c).summary
-            }))
-          }
-        }, {
-          onSuccess: () => setStep("result"),
-          onError: () => setStep("result")
-        });
-      }, 2500); 
+      setRevealed([false, false, false]);
+      setStep("revealing");
     }, 1000);
+  };
+
+  const handleCardTap = (index: number) => {
+    if (step !== "revealing" || revealed[index]) return;
+
+    if (index === 1 && !revealed[0]) {
+      setHint({ index, text: "You should look at your past first" });
+      setTimeout(() => setHint(null), 2500);
+      return;
+    }
+    if (index === 2 && (!revealed[0] || !revealed[1])) {
+      setHint({ index, text: "You should look at your past/present first" });
+      setTimeout(() => setHint(null), 2500);
+      return;
+    }
+
+    const next = [...revealed];
+    next[index] = true;
+    setRevealed(next);
+
+    if (next.every(Boolean)) {
+      setTimeout(() => runInterpretation(drawn), 1200);
+    }
   };
 
   return (
@@ -75,24 +104,43 @@ export function ReadingSpread() {
           </motion.div>
         )}
 
-        {(step === "drawing" || step === "interpreting" || step === "result") && (
+        {(step === "drawing" || step === "revealing" || step === "interpreting" || step === "result") && (
           <motion.div 
             key="reading"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             className="w-full flex flex-col items-center gap-16"
           >
+            {step === "revealing" && (
+              <p className="text-muted-foreground font-serif text-lg text-center -mb-8">
+                Tap each card to reveal it, one at a time — past, then present, then future.
+              </p>
+            )}
+
             <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 lg:gap-12 w-full mt-4">
               {[0, 1, 2].map((i) => (
                 <div key={i} className="flex flex-col items-center gap-4">
                   <span className="text-sm font-serif uppercase tracking-widest text-primary/60">
-                    {i === 0 ? "Past" : i === 1 ? "Present" : "Future"}
+                    {POSITION_LABELS[i]}
                   </span>
-                  <TarotCard 
-                    drawnCard={drawn[i]} 
-                    isFlipped={drawn.length > 0} 
-                    delay={i * 0.4} 
+                  <TarotCard
+                    drawnCard={drawn[i]}
+                    isFlipped={step === "drawing" ? false : step === "revealing" ? revealed[i] : drawn.length > 0}
+                    delay={step === "drawing" ? 0 : i * 0.1}
+                    onClick={step === "revealing" ? () => handleCardTap(i) : undefined}
                   />
+                  <AnimatePresence>
+                    {hint?.index === i && (
+                      <motion.p
+                        initial={{ opacity: 0, y: -6 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0 }}
+                        className="text-secondary font-serif text-sm text-center italic max-w-[200px]"
+                      >
+                        {hint.text}
+                      </motion.p>
+                    )}
+                  </AnimatePresence>
                 </div>
               ))}
             </div>
