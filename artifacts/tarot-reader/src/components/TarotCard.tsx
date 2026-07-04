@@ -37,12 +37,12 @@ export function TarotCard({ drawnCard, isFlipped, delay = 0 }: TarotCardProps) {
 
         {/* Card Front */}
         <div
-          className="absolute inset-0 w-full h-full backface-hidden rounded-xl border border-primary/50 bg-card flex flex-col items-stretch p-2 gap-2 rotate-y-180 shadow-xl overflow-hidden"
+          className="absolute inset-0 w-full h-full backface-hidden rounded-xl bg-card flex flex-col items-stretch p-2 gap-2 rotate-y-180 shadow-xl overflow-hidden"
           style={{ transform: `rotateY(180deg)` }} // keep face always oriented correctly relative to the wrapper
         >
           {drawnCard && (
             <>
-              <div className="relative flex-1 min-h-0 rounded-lg overflow-hidden border border-primary/20 bg-background flex items-center justify-center">
+              <div className="relative flex-1 min-h-0 rounded-lg overflow-hidden bg-background flex items-center justify-center">
                 <img
                   src={imageForCard(drawnCard.card)}
                   alt={`${drawnCard.card.name} (${isReversed ? "reversed" : "upright"})`}
