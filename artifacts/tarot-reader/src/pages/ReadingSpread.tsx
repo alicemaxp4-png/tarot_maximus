@@ -51,16 +51,15 @@ export function ReadingSpread() {
     if (step !== "revealing" || revealed[index]) return;
 
     if (index === 1 && !revealed[0]) {
-      setHint({ index, text: "You should look at your past first" });
-      setTimeout(() => setHint(null), 2500);
+      setHint({ index, text: "Be patient. Look at your past first" });
       return;
     }
-    if (index === 2 && (!revealed[0] || !revealed[1])) {
-      setHint({ index, text: "You should look at your past/present first" });
-      setTimeout(() => setHint(null), 2500);
+    if (index === 2 && !revealed[1]) {
+      setHint({ index, text: "Be patient. Look at your present first" });
       return;
     }
 
+    setHint(null);
     const next = [...revealed];
     next[index] = true;
     setRevealed(next);
@@ -135,7 +134,7 @@ export function ReadingSpread() {
                         initial={{ opacity: 0, y: -6 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0 }}
-                        className="text-secondary font-serif text-sm text-center italic max-w-[200px]"
+                        className="text-secondary font-serif text-sm text-center not-italic max-w-[200px]"
                       >
                         {hint.text}
                       </motion.p>
