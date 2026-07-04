@@ -134,3 +134,17 @@
 .rotate-y-180 {
   transform: rotateY(180deg);
 }
+
+@keyframes golden-aura-pulse {
+  0%, 100% {
+    box-shadow: 0 0 12px 2px rgba(212, 175, 55, 0.35), 0 0 0 0 rgba(212, 175, 55, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 32px 10px rgba(212, 175, 55, 0.65), 0 0 55px 18px rgba(212, 175, 55, 0.25);
+  }
+}
+
+.golden-aura {
+  border-radius: 0.85rem;
+  animation: golden-aura-pulse 2.2s ease-in-out infinite;
+}

@@ -7,6 +7,7 @@
  */
 
 export * from './cardPosition';
+export * from './cardReading';
 export * from './drawnCard';
 export * from './drawnCardOrientation';
 export * from './errorResponse';

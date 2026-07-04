@@ -115,10 +115,24 @@ components:
           maxItems: 3
           items:
             $ref: "#/components/schemas/DrawnCard"
+    CardReading:
+      type: object
+      required: [position, reading]
+      properties:
+        position:
+          $ref: "#/components/schemas/CardPosition"
+        reading:
+          type: string
     Reading:
       type: object
       required: [interpretation]
       properties:
         interpretation:
           type: string
+        overview:
+          type: ["string", "null"]
+        cardReadings:
+          type: ["array", "null"]
+          items:
+            $ref: "#/components/schemas/CardReading"
 

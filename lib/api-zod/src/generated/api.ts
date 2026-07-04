@@ -39,7 +39,12 @@ export const InterpretReadingBody = zod.object({
 })
 
 export const InterpretReadingResponse = zod.object({
-  "interpretation": zod.string()
+  "interpretation": zod.string(),
+  "overview": zod.string().nullish(),
+  "cardReadings": zod.array(zod.object({
+  "position": zod.enum(['day', 'past', 'present', 'future']),
+  "reading": zod.string()
+})).nullish()
 })
 
 

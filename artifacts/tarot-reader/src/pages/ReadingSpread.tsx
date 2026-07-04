@@ -8,12 +8,16 @@ import { Button } from "@/components/ui/button";
 import { Loader2, ArrowLeft } from "lucide-react";
 
 const POSITION_LABELS = ["Past", "Present", "Future"];
+const POSITION_KEYS = ["past", "present", "future"] as const;
+
+type SpotlightStage = "overview" | "past" | "present" | "future" | "done";
 
 export function ReadingSpread() {
-  const [step, setStep] = useState<"intro" | "drawing" | "revealing" | "interpreting" | "result">("intro");
+  const [step, setStep] = useState<"intro" | "drawing" | "revealing" | "interpreting" | "spotlight" | "result">("intro");
   const [drawn, setDrawn] = useState<DrawnCard[]>([]);
   const [revealed, setRevealed] = useState<boolean[]>([false, false, false]);
   const [hint, setHint] = useState<{ index: number; text: string } | null>(null);
+  const [spotlightStage, setSpotlightStage] = useState<SpotlightStage>("overview");
   const interpret = useInterpretReading();
 
   const runInterpretation = (cards: DrawnCard[]) => {
@@ -31,7 +35,10 @@ export function ReadingSpread() {
         }))
       }
     }, {
-      onSuccess: () => setStep("result"),
+      onSuccess: () => {
+        setSpotlightStage("overview");
+        setStep("spotlight");
+      },
       onError: () => setStep("result")
     });
   };
@@ -48,6 +55,7 @@ export function ReadingSpread() {
   };
 
   const handleCardTap = (index: number) => {
+    console.log("[tarot-debug] handleCardTap", { index, step, revealed });
     if (step !== "revealing" || revealed[index]) return;
 
     if (index === 1 && !revealed[0]) {
@@ -63,9 +71,46 @@ export function ReadingSpread() {
     const next = [...revealed];
     next[index] = true;
     setRevealed(next);
+    console.log("[tarot-debug] revealed updated", next);
 
     if (next.every(Boolean)) {
+      console.log("[tarot-debug] all revealed, scheduling interpretation");
       setTimeout(() => runInterpretation(drawn), 1200);
+    }
+  };
+
+  const cardReadingFor = (position: (typeof POSITION_KEYS)[number]) =>
+    interpret.data?.cardReadings?.find((c) => c.position === position)?.reading;
+
+  const spotlightIndex =
+    step === "spotlight"
+      ? spotlightStage === "past"
+        ? 0
+        : spotlightStage === "present"
+          ? 1
+          : spotlightStage === "future"
+            ? 2
+            : null
+      : null;
+
+  const glowIndex =
+    step === "spotlight"
+      ? spotlightStage === "overview"
+        ? 0
+        : spotlightStage === "past"
+          ? 1
+          : spotlightStage === "present"
+            ? 2
+            : null
+      : null;
+
+  const advanceSpotlight = () => {
+    if (spotlightStage === "overview") setSpotlightStage("past");
+    else if (spotlightStage === "past") setSpotlightStage("present");
+    else if (spotlightStage === "present") setSpotlightStage("future");
+    else if (spotlightStage === "future") {
+      setSpotlightStage("done");
+      setStep("result");
     }
   };
 
@@ -103,7 +148,7 @@ export function ReadingSpread() {
           </motion.div>
         )}
 
-        {(step === "drawing" || step === "revealing" || step === "interpreting" || step === "result") && (
+        {(step === "drawing" || step === "revealing" || step === "interpreting" || step === "spotlight" || step === "result") && (
           <motion.div 
             key="reading"
             initial={{ opacity: 0 }}
@@ -118,16 +163,29 @@ export function ReadingSpread() {
 
             <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 lg:gap-12 w-full mt-4">
               {[0, 1, 2].map((i) => (
-                <div key={i} className="flex flex-col items-center gap-4">
+                <motion.div
+                  key={i}
+                  layout
+                  transition={{ type: "spring", stiffness: 120, damping: 18 }}
+                  className="flex flex-col items-center gap-4"
+                  animate={{
+                    scale: spotlightIndex === i ? 1.25 : spotlightIndex !== null ? 0.85 : 1,
+                    opacity: spotlightIndex !== null && spotlightIndex !== i ? 0.35 : 1,
+                    y: spotlightIndex === i ? -10 : 0,
+                  }}
+                  style={{ zIndex: spotlightIndex === i ? 20 : 1 }}
+                >
                   <span className="text-sm font-serif uppercase tracking-widest text-primary/60">
                     {POSITION_LABELS[i]}
                   </span>
-                  <TarotCard
-                    drawnCard={drawn[i]}
-                    isFlipped={step === "drawing" ? false : step === "revealing" ? revealed[i] : drawn.length > 0}
-                    delay={step === "drawing" ? 0 : i * 0.1}
-                    onClick={step === "revealing" ? () => handleCardTap(i) : undefined}
-                  />
+                  <div className={glowIndex === i ? "golden-aura" : undefined}>
+                    <TarotCard
+                      drawnCard={drawn[i]}
+                      isFlipped={step === "drawing" ? false : step === "revealing" ? revealed[i] : true}
+                      delay={step === "drawing" ? 0 : i * 0.1}
+                      onClick={step === "revealing" ? () => handleCardTap(i) : undefined}
+                    />
+                  </div>
                   <AnimatePresence>
                     {hint?.index === i && (
                       <motion.p
@@ -140,7 +198,25 @@ export function ReadingSpread() {
                       </motion.p>
                     )}
                   </AnimatePresence>
-                </div>
+
+                  {step === "spotlight" && spotlightIndex === i && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      className="max-w-sm text-center space-y-4 pt-2"
+                    >
+                      <p className="text-muted-foreground leading-relaxed">
+                        {cardReadingFor(POSITION_KEYS[i])}
+                      </p>
+                      <Button
+                        onClick={advanceSpotlight}
+                        className="bg-primary hover:bg-primary/90 text-primary-foreground font-serif rounded-full px-8"
+                      >
+                        {i < 2 ? `Show me my ${POSITION_LABELS[i + 1].toLowerCase()}` : "Reveal my full reading"}
+                      </Button>
+                    </motion.div>
+                  )}
+                </motion.div>
               ))}
             </div>
 
@@ -151,6 +227,26 @@ export function ReadingSpread() {
               >
                 <Loader2 className="w-8 h-8 animate-spin mx-auto opacity-70" />
                 <p className="font-serif text-lg animate-pulse">Deciphering the energies...</p>
+              </motion.div>
+            )}
+
+            {step === "spotlight" && spotlightStage === "overview" && (
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="w-full max-w-2xl text-center space-y-6"
+              >
+                <h2 className="text-2xl font-serif text-primary">Your Reading</h2>
+                <p className="text-muted-foreground leading-relaxed text-[1.1rem]">
+                  {interpret.data?.overview}
+                </p>
+                <Button
+                  onClick={advanceSpotlight}
+                  size="lg"
+                  className="bg-primary hover:bg-primary/90 text-primary-foreground font-serif text-lg px-10 py-6 rounded-full"
+                >
+                  Show me my past
+                </Button>
               </motion.div>
             )}
 

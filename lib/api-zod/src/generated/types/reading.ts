@@ -5,7 +5,12 @@
  * API specification
  * OpenAPI spec version: 0.1.0
  */
+import type { CardReading } from './cardReading';
 
 export interface Reading {
   interpretation: string;
+  /** @nullable */
+  overview?: string | null;
+  /** @nullable */
+  cardReadings?: CardReading[] | null;
 }

@@ -60,7 +60,16 @@ export interface ReadingInput {
   cards: DrawnCard[];
 }
 
+export interface CardReading {
+  position: CardPosition;
+  reading: string;
+}
+
 export interface Reading {
   interpretation: string;
+  /** @nullable */
+  overview?: string | null;
+  /** @nullable */
+  cardReadings?: CardReading[] | null;
 }
 
