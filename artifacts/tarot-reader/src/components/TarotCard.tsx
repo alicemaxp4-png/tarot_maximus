@@ -37,22 +37,22 @@ export function TarotCard({ drawnCard, isFlipped, delay = 0 }: TarotCardProps) {
 
         {/* Card Front */}
         <div
-          className="absolute inset-0 w-full h-full backface-hidden rounded-xl border border-primary/50 bg-card flex flex-col items-center p-2 rotate-y-180 shadow-xl overflow-hidden"
+          className="absolute inset-0 w-full h-full backface-hidden rounded-xl border border-primary/50 bg-card flex flex-col items-stretch p-2 gap-2 rotate-y-180 shadow-xl overflow-hidden"
           style={{ transform: `rotateY(180deg)` }} // keep face always oriented correctly relative to the wrapper
         >
           {drawnCard && (
-            <div className="relative w-full h-full rounded-lg overflow-hidden">
-              <img
-                src={imageForCard(drawnCard.card)}
-                alt={`${drawnCard.card.name} (${isReversed ? "reversed" : "upright"})`}
-                className={`w-full h-full object-cover transition-transform duration-700 ${isReversed ? "rotate-180" : ""}`}
-                draggable={false}
-              />
+            <>
+              <div className="relative flex-1 min-h-0 rounded-lg overflow-hidden border border-primary/20">
+                <img
+                  src={imageForCard(drawnCard.card)}
+                  alt={`${drawnCard.card.name} (${isReversed ? "reversed" : "upright"})`}
+                  className={`w-full h-full object-cover transition-transform duration-700 ${isReversed ? "rotate-180" : ""}`}
+                  draggable={false}
+                />
+              </div>
 
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent pointer-events-none" />
-
-              <div className="absolute inset-x-0 bottom-0 p-2 flex flex-col items-center gap-1">
-                <span className="text-white text-sm font-serif leading-tight text-center drop-shadow">
+              <div className="flex flex-col items-center gap-1 shrink-0 py-1">
+                <span className="text-primary text-sm font-serif leading-tight text-center">
                   {drawnCard.card.name}
                 </span>
                 <span
@@ -65,9 +65,7 @@ export function TarotCard({ drawnCard, isFlipped, delay = 0 }: TarotCardProps) {
                   {isReversed ? "Reversed" : "Upright"}
                 </span>
               </div>
-
-              <div className="absolute inset-0 border-2 border-primary/20 rounded-lg pointer-events-none" />
-            </div>
+            </>
           )}
         </div>
       </motion.div>
