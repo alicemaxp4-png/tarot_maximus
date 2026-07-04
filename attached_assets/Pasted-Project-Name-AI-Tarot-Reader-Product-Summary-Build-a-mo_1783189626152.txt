@@ -1,0 +1,686 @@
+Project Name
+
+AI Tarot Reader
+
+Product Summary
+
+Build a modern, mobile-first tarot reading web application that delivers instant AI-powered tarot interpretations without requiring user registration.
+
+The experience should feel elegant, mystical, and effortless. Users should be able to open the website, choose a reading, reveal tarot cards, and receive a personalized interpretation in under one minute.
+
+The application is intended for reflection, guidance, and entertainment—not fortune telling or professional advice.
+
+Goals
+Primary Goals
+No login required
+Works on desktop and mobile browsers
+Beautiful tarot card animations
+AI-generated readings based on traditional Rider–Waite tarot meanings
+Fast loading
+Clean modern UI
+Easy to expand with additional spreads later
+Tech Stack
+
+Frontend
+
+Next.js 15
+React
+TypeScript
+Tailwind CSS
+Framer Motion
+
+Backend
+
+Next.js Server Actions / API Routes
+
+AI
+
+OpenAI Responses API
+
+Deployment
+
+Replit Deployments
+
+Database
+
+None required for MVP.
+
+Everything should work without authentication or persistent storage.
+
+User Journey
+Landing Page
+
+↓
+
+Choose Reading Type
+
+↓
+
+(Optional) Enter Question
+
+↓
+
+Shuffle Deck Animation
+
+↓
+
+Cards Randomly Selected
+
+↓
+
+Cards Reveal Animation
+
+↓
+
+AI Interpretation
+
+↓
+
+Start New Reading
+Reading Types
+1. Card of the Day
+
+Purpose
+
+Quick daily guidance.
+
+Flow
+
+User taps
+
+Card of the Day
+
+↓
+
+Animated deck shuffles
+
+↓
+
+One random card is selected
+
+↓
+
+Random orientation
+
+Upright
+Reversed
+
+↓
+
+Card flips over
+
+↓
+
+AI interpretation appears
+
+Reading includes
+Card image
+Card name
+Orientation
+Keywords
+Meaning
+Reflection
+Practical advice
+2. Ask a Question
+
+Purpose
+
+User asks about a situation.
+
+Example questions
+
+Should I change jobs?
+What should I focus on?
+How is my relationship progressing?
+Flow
+
+User enters a question
+
+↓
+
+Clicks Continue
+
+↓
+
+Deck shuffles
+
+↓
+
+Three cards drawn
+
+Past
+
+Present
+
+Future
+
+↓
+
+Cards reveal one-by-one
+
+↓
+
+AI interpretation generated
+
+Reading includes
+
+User question
+Past
+Present
+Future
+Overall guidance
+Final reflection
+3. Past • Present • Future
+
+Purpose
+
+General energy reading without asking a question.
+
+Flow
+
+Select spread
+
+↓
+
+Shuffle
+
+↓
+
+Three cards
+
+↓
+
+Reveal
+
+↓
+
+AI interpretation
+
+Tarot Deck
+
+Use the complete Rider–Waite Tarot.
+
+Total cards
+
+78
+
+Major Arcana
+
+22 cards
+
+Minor Arcana
+
+Four suits
+
+Cups
+Pentacles
+Wands
+Swords
+
+Each suit contains
+
+Ace
+
+2–10
+
+Page
+
+Knight
+
+Queen
+
+King
+
+Card Orientation
+
+Each drawn card has a random orientation.
+
+Probability
+
+50% Upright
+
+50% Reversed
+
+Implementation
+
+const orientation =
+Math.random() > 0.5
+    ? "upright"
+    : "reversed";
+
+When reversed
+
+Rotate card image 180°
+
+Card Selection Rules
+
+Every spread uses unique cards.
+
+Example
+
+Three-card reading
+
+❌ Never
+
+The Fool
+
+The Fool
+
+Strength
+
+✅ Always
+
+The Fool
+
+Strength
+
+Six of Cups
+
+Card Data Structure
+
+Create a local JSON file containing all 78 cards.
+
+Example
+
+{
+  "id": 0,
+  "name": "The Fool",
+  "arcana": "Major",
+  "number": 0,
+  "image": "/cards/the-fool.webp",
+  "upright": {
+    "keywords": [
+      "new beginnings",
+      "faith",
+      "adventure"
+    ],
+    "summary": "Original summary written for this app."
+  },
+  "reversed": {
+    "keywords": [
+      "hesitation",
+      "recklessness"
+    ],
+    "summary": "Original summary written for this app."
+  }
+}
+
+Important
+
+Do NOT scrape or copy copyrighted text from external tarot websites.
+
+Instead, create original descriptions inspired by traditional Rider–Waite interpretations.
+
+AI Reading Generation
+
+The AI should never invent card meanings.
+
+It receives:
+
+User question (optional)
+Selected cards
+Orientation
+Traditional meanings from the local JSON database
+
+The AI combines them into a natural reading.
+
+Example prompt
+
+You are an experienced tarot reader.
+
+Use only the supplied card meanings.
+
+Do not invent different meanings.
+
+Avoid predicting the future as fact.
+
+Frame the reading as reflection,
+possibilities,
+personal insight,
+and guidance.
+
+Question:
+
+{{question}}
+
+Cards:
+
+Past
+{{card}}
+
+Present
+{{card}}
+
+Future
+{{card}}
+
+Write a thoughtful reading.
+
+Maximum length:
+500 words.
+Home Page
+
+Hero section
+
+Title
+
+AI Tarot Reader
+
+Subtitle
+
+Draw cards.
+Reflect.
+Discover new perspectives.
+
+Three large cards
+
+🃏 Card of the Day
+
+✨ Ask a Question
+
+🔮 Past • Present • Future
+
+Background
+
+Animated stars
+
+Soft glowing particles
+
+Gradient
+
+Dark purple
+
+Shuffle Animation
+
+When drawing
+
+Deck shakes
+
+Cards spread
+
+Glow animation
+
+Mystical particles
+
+Duration
+
+Approximately
+
+2 seconds
+
+Button disabled while shuffling
+
+Reveal Animation
+
+Cards appear face down
+
+↓
+
+Flip
+
+↓
+
+Reveal artwork
+
+↓
+
+Rotate if reversed
+
+↓
+
+Fade in interpretation
+
+Reveal cards one at a time
+
+Delay
+
+500 ms
+
+Reading Screen
+
+Each card displayed inside a beautiful panel.
+
+Example
+
+Past
+
+[Card]
+
+The Hermit
+
+Reversed
+
+Meaning...
+
+----------------
+
+Present
+
+[Card]
+
+Strength
+
+Upright
+
+Meaning...
+
+----------------
+
+Future
+
+[Card]
+
+The Star
+
+Upright
+
+Meaning...
+
+----------------
+
+Overall Reading
+
+Bottom buttons
+
+New Reading
+Return Home
+UI Style
+
+Theme
+
+Modern mysticism
+
+Colors
+
+Background
+
+#090A14
+
+Primary
+
+#D4AF37
+
+Secondary
+
+#6B46C1
+
+Accent
+
+#3B82F6
+
+Text
+
+#FFFFFF
+
+Muted
+
+#C4C4C4
+Typography
+
+Headings
+
+Cormorant Garamond
+
+Body
+
+Inter
+
+Buttons
+
+Semi-bold
+
+Rounded corners
+
+Large touch targets
+
+Responsive Design
+
+Mobile-first.
+
+Supported widths
+
+320 px
+375 px
+390 px
+430 px
+Tablet
+Desktop
+
+Cards should stack vertically on phones.
+
+Three-card spread becomes a horizontal row on desktop.
+
+Navigation
+/
+
+Landing
+
+/reading/day
+
+/reading/question
+
+/reading/past-present-future
+
+/result
+Components
+
+Required reusable components
+
+Navbar
+Hero
+Reading Selector
+Tarot Deck
+Tarot Card
+Shuffle Animation
+Card Reveal
+Reading Layout
+AI Reading
+Loading Spinner
+Footer
+Folder Structure
+app/
+
+components/
+
+lib/
+
+cards/
+
+public/cards/
+
+types/
+
+hooks/
+
+styles/
+
+api/
+
+utils/
+Performance Requirements
+
+Page load
+
+Under 2 seconds
+
+AI response
+
+Under 10 seconds
+
+Animations
+
+60 FPS
+
+Images
+
+WebP
+
+Lazy loaded
+
+Accessibility
+
+Keyboard navigation
+
+High contrast
+
+ARIA labels
+
+Reduced motion support
+
+Alt text on every card
+
+Error Handling
+
+If AI fails
+
+Show
+
+The cards have been revealed,
+but the interpretation is temporarily unavailable.
+
+Please try again.
+
+If network fails
+
+Retry button
+
+If prompt empty
+
+Disable Continue button
+
+Future Features (Not MVP)
+Celtic Cross spread
+Love spread
+Career spread
+Horseshoe spread
+Daily journal
+Reading history
+Favorite readings
+Share reading as image
+AI voice narration
+Multiple tarot decks
+Moon phases
+Zodiac personalization
+Multi-language support
+Dark/light themes
+Acceptance Criteria
+
+The application is considered complete when:
+
+Users can access the app without creating an account.
+All three reading modes function correctly.
+Cards are selected randomly with no duplicates in a spread.
+Each card is randomly upright or reversed.
+Card reveal animations work smoothly on desktop and mobile.
+AI generates a contextual interpretation using only the supplied card meanings.
+The interface is fully responsive and optimized for touch devices.
+No user data or reading history is stored.
+The application is deployable directly from Replit with environment variables for the OpenAI API key.
+Additional AI Implementation Notes for Replit
+Generate the entire project using Next.js App Router and TypeScript.
+Keep the code modular, reusable, and production-ready.
+Use Server Actions or API Routes so the OpenAI API key is never exposed to the client.
+Store the 78-card database in a local JSON or TypeScript file under /cards.
+Use Framer Motion for all animations and Tailwind CSS for styling.
+Write clean, documented code with clear separation between UI, business logic, and AI prompt generation.
+Ensure the app is easy to extend with new spreads and additional tarot decks in the future.

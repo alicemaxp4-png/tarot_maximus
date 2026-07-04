@@ -10,6 +10,8 @@ servers:
 tags:
   - name: health
     description: Health operations
+  - name: readings
+    description: Tarot reading operations
 paths:
   /healthz:
     get:
@@ -24,6 +26,41 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+  /readings/interpret:
+    post:
+      operationId: interpretReading
+      tags: [readings]
+      summary: Generate an AI tarot reading interpretation
+      description: >
+        Takes a reading type, an optional question, and the drawn cards
+        (with their orientation and traditional meanings) and returns an
+        AI-generated reflective interpretation grounded only in the
+        supplied card meanings.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ReadingInput"
+      responses:
+        "200":
+          description: Generated interpretation
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Reading"
+        "400":
+          description: Invalid request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "502":
+          description: AI generation failed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
 components:
   schemas:
     HealthStatus:
@@ -33,4 +70,55 @@ components:
           type: string
       required:
         - status
+    ErrorResponse:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
+    ReadingType:
+      type: string
+      enum: [day, question, past-present-future]
+    CardPosition:
+      type: string
+      enum: [day, past, present, future]
+    DrawnCard:
+      type: object
+      required: [name, arcana, orientation, position, keywords, summary]
+      properties:
+        name:
+          type: string
+        arcana:
+          type: string
+        orientation:
+          type: string
+          enum: [upright, reversed]
+        position:
+          $ref: "#/components/schemas/CardPosition"
+        keywords:
+          type: array
+          items:
+            type: string
+        summary:
+          type: string
+    ReadingInput:
+      type: object
+      required: [readingType, cards]
+      properties:
+        readingType:
+          $ref: "#/components/schemas/ReadingType"
+        question:
+          type: ["string", "null"]
+        cards:
+          type: array
+          minItems: 1
+          maxItems: 3
+          items:
+            $ref: "#/components/schemas/DrawnCard"
+    Reading:
+      type: object
+      required: [interpretation]
+      properties:
+        interpretation:
+          type: string
 

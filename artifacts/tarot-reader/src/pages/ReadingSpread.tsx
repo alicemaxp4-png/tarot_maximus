@@ -1,0 +1,136 @@
+import { useState } from "react";
+import { Link } from "wouter";
+import { motion, AnimatePresence } from "framer-motion";
+import { drawCards, meaningFor, DrawnCard } from "../data/cards";
+import { useInterpretReading } from "@workspace/api-client-react";
+import { TarotCard } from "../components/TarotCard";
+import { Button } from "@/components/ui/button";
+import { Loader2, ArrowLeft } from "lucide-react";
+
+export function ReadingSpread() {
+  const [step, setStep] = useState<"intro" | "drawing" | "interpreting" | "result">("intro");
+  const [drawn, setDrawn] = useState<DrawnCard[]>([]);
+  const interpret = useInterpretReading();
+
+  const startDraw = () => {
+    setStep("drawing");
+    const cards = drawCards(3);
+    
+    setTimeout(() => {
+      setDrawn(cards);
+      
+      setTimeout(() => {
+        setStep("interpreting");
+        interpret.mutate({
+          data: {
+            readingType: "past-present-future",
+            cards: cards.map((c, i) => ({
+              name: c.card.name,
+              arcana: c.card.arcana,
+              orientation: c.orientation,
+              position: i === 0 ? "past" : i === 1 ? "present" : "future",
+              keywords: meaningFor(c).keywords,
+              summary: meaningFor(c).summary
+            }))
+          }
+        }, {
+          onSuccess: () => setStep("result"),
+          onError: () => setStep("result")
+        });
+      }, 2500); 
+    }, 1000);
+  };
+
+  return (
+    <div className="min-h-[100dvh] flex flex-col items-center justify-start px-4 py-12 md:py-24 max-w-5xl mx-auto">
+      <div className="w-full mb-12">
+        <Link href="/" className="inline-flex items-center text-muted-foreground hover:text-foreground transition-colors font-serif text-lg">
+          <ArrowLeft className="w-4 h-4 mr-2" /> Return
+        </Link>
+      </div>
+
+      <AnimatePresence mode="wait">
+        {step === "intro" && (
+          <motion.div 
+            key="intro"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            className="text-center w-full max-w-2xl mx-auto space-y-8"
+          >
+            <h1 className="text-4xl md:text-5xl font-serif text-primary">Life Energy Spread</h1>
+            <p className="text-muted-foreground text-lg">
+              A general reading seeking guidance on your broader life path. The cards will reveal the foundation of your past, the reality of your present, and the direction of your future.
+            </p>
+            
+            <div className="pt-6">
+              <Button 
+                onClick={startDraw}
+                size="lg" 
+                className="bg-primary hover:bg-primary/90 text-primary-foreground font-serif text-xl px-12 py-6 rounded-full"
+              >
+                Draw Three Cards
+              </Button>
+            </div>
+          </motion.div>
+        )}
+
+        {(step === "drawing" || step === "interpreting" || step === "result") && (
+          <motion.div 
+            key="reading"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            className="w-full flex flex-col items-center gap-16"
+          >
+            <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 lg:gap-12 w-full mt-4">
+              {[0, 1, 2].map((i) => (
+                <div key={i} className="flex flex-col items-center gap-4">
+                  <span className="text-sm font-serif uppercase tracking-widest text-primary/60">
+                    {i === 0 ? "Past" : i === 1 ? "Present" : "Future"}
+                  </span>
+                  <TarotCard 
+                    drawnCard={drawn[i]} 
+                    isFlipped={drawn.length > 0} 
+                    delay={i * 0.4} 
+                  />
+                </div>
+              ))}
+            </div>
+
+            {step === "interpreting" && (
+              <motion.div 
+                initial={{ opacity: 0 }} animate={{ opacity: 1 }} 
+                className="text-center space-y-4 text-primary"
+              >
+                <Loader2 className="w-8 h-8 animate-spin mx-auto opacity-70" />
+                <p className="font-serif text-lg animate-pulse">Deciphering the energies...</p>
+              </motion.div>
+            )}
+
+            {step === "result" && (
+              <motion.div 
+                initial={{ opacity: 0, y: 20 }} 
+                animate={{ opacity: 1, y: 0 }} 
+                className="w-full max-w-3xl prose prose-invert prose-p:text-muted-foreground prose-headings:text-foreground prose-headings:font-serif max-w-none"
+              >
+                {interpret.error ? (
+                  <div className="text-destructive text-center">
+                    <p>The connection was lost. Please try again.</p>
+                    <Button variant="outline" onClick={startDraw} className="mt-4">Redraw</Button>
+                  </div>
+                ) : (
+                  <div className="space-y-6 border-t border-border pt-8 mt-8">
+                    <h2 className="text-2xl font-serif text-center mb-8 text-primary">Your Reading</h2>
+                    <div className="whitespace-pre-wrap leading-relaxed text-[1.1rem]">
+                      {interpret.data?.interpretation}
+                    </div>
+                  </div>
+                )}
+              </motion.div>
+            )}
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}

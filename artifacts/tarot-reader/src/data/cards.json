@@ -1,0 +1,1818 @@
+[
+  {
+    "id": 0,
+    "name": "The Fool",
+    "arcana": "Major",
+    "suit": null,
+    "number": 0,
+    "upright": {
+      "keywords": [
+        "new beginnings",
+        "faith",
+        "adventure",
+        "innocence"
+      ],
+      "summary": "A leap into the unknown, taken with an open heart rather than a fixed plan. The Fool invites trust in the journey itself, and a willingness to begin before every answer is known."
+    },
+    "reversed": {
+      "keywords": [
+        "hesitation",
+        "recklessness",
+        "naivety"
+      ],
+      "summary": "Reluctance to take the first step, or the opposite: leaping without any thought for consequence. The reversed Fool asks for a middle path between paralysis and carelessness."
+    }
+  },
+  {
+    "id": 1,
+    "name": "The Magician",
+    "arcana": "Major",
+    "suit": null,
+    "number": 1,
+    "upright": {
+      "keywords": [
+        "willpower",
+        "resourcefulness",
+        "action",
+        "manifestation"
+      ],
+      "summary": "Every tool needed is already at hand. The Magician represents the moment intention turns into deliberate, focused action, and raw potential becomes something real."
+    },
+    "reversed": {
+      "keywords": [
+        "manipulation",
+        "untapped talent",
+        "poor planning"
+      ],
+      "summary": "Skill or opportunity is present but misapplied, scattered, or used for self-serving ends. The invitation is to realign intention with integrity before acting again."
+    }
+  },
+  {
+    "id": 2,
+    "name": "The High Priestess",
+    "arcana": "Major",
+    "suit": null,
+    "number": 2,
+    "upright": {
+      "keywords": [
+        "intuition",
+        "mystery",
+        "inner knowing",
+        "stillness"
+      ],
+      "summary": "A quiet call to trust what is felt rather than what is explained. The High Priestess sits at the threshold between the conscious and the hidden, holding knowledge that only reveals itself in stillness."
+    },
+    "reversed": {
+      "keywords": [
+        "disconnection",
+        "secrets",
+        "ignored instincts"
+      ],
+      "summary": "Intuition is being drowned out by noise, or something important is being withheld or avoided. A return to quiet, honest reflection is called for."
+    }
+  },
+  {
+    "id": 3,
+    "name": "The Empress",
+    "arcana": "Major",
+    "suit": null,
+    "number": 3,
+    "upright": {
+      "keywords": [
+        "abundance",
+        "nurturing",
+        "creativity",
+        "growth"
+      ],
+      "summary": "Fertile, generous energy that supports growth without forcing it. The Empress represents comfort, creativity, and the natural unfolding of what has been cared for."
+    },
+    "reversed": {
+      "keywords": [
+        "neglect",
+        "creative block",
+        "overdependence"
+      ],
+      "summary": "Self-care or a creative project has been neglected, or nurturing has tipped into smothering. A gentler, more sustainable balance is needed."
+    }
+  },
+  {
+    "id": 4,
+    "name": "The Emperor",
+    "arcana": "Major",
+    "suit": null,
+    "number": 4,
+    "upright": {
+      "keywords": [
+        "structure",
+        "authority",
+        "stability",
+        "discipline"
+      ],
+      "summary": "Order built through discipline and clear boundaries. The Emperor represents the steady framework that allows other things to grow safely within it."
+    },
+    "reversed": {
+      "keywords": [
+        "rigidity",
+        "control",
+        "instability"
+      ],
+      "summary": "Structure has become control, or there is a lack of grounding altogether. The reversed Emperor asks where rules serve growth and where they only serve fear."
+    }
+  },
+  {
+    "id": 5,
+    "name": "The Hierophant",
+    "arcana": "Major",
+    "suit": null,
+    "number": 5,
+    "upright": {
+      "keywords": [
+        "tradition",
+        "guidance",
+        "belief systems",
+        "learning"
+      ],
+      "summary": "Wisdom passed down through established paths, teachers, or shared values. The Hierophant honors structure and community as a source of meaning."
+    },
+    "reversed": {
+      "keywords": [
+        "nonconformity",
+        "questioning tradition",
+        "restriction"
+      ],
+      "summary": "Inherited beliefs no longer fit, or convention is being followed out of habit rather than conviction. Room is opening to find one's own path."
+    }
+  },
+  {
+    "id": 6,
+    "name": "The Lovers",
+    "arcana": "Major",
+    "suit": null,
+    "number": 6,
+    "upright": {
+      "keywords": [
+        "connection",
+        "harmony",
+        "values",
+        "choice"
+      ],
+      "summary": "A meaningful bond, or a choice that reflects deeply held values. The Lovers point to alignment between the heart and one's sense of self."
+    },
+    "reversed": {
+      "keywords": [
+        "misalignment",
+        "disharmony",
+        "avoidance"
+      ],
+      "summary": "A relationship or decision is out of balance, or a choice is being avoided altogether. The reversed Lovers ask for honesty about what truly matters."
+    }
+  },
+  {
+    "id": 7,
+    "name": "The Chariot",
+    "arcana": "Major",
+    "suit": null,
+    "number": 7,
+    "upright": {
+      "keywords": [
+        "determination",
+        "willpower",
+        "victory",
+        "focus"
+      ],
+      "summary": "Forward motion achieved by holding opposing forces in balance through sheer will. The Chariot represents disciplined drive toward a clear goal."
+    },
+    "reversed": {
+      "keywords": [
+        "lack of direction",
+        "aggression",
+        "loss of control"
+      ],
+      "summary": "Momentum has scattered, or force is being used without direction. Recentering on the actual destination restores control."
+    }
+  },
+  {
+    "id": 8,
+    "name": "Strength",
+    "arcana": "Major",
+    "suit": null,
+    "number": 8,
+    "upright": {
+      "keywords": [
+        "courage",
+        "compassion",
+        "inner strength",
+        "patience"
+      ],
+      "summary": "Quiet, patient strength that tames difficulty through calm rather than force. Strength represents mastery over fear through self-compassion."
+    },
+    "reversed": {
+      "keywords": [
+        "self-doubt",
+        "insecurity",
+        "impatience"
+      ],
+      "summary": "Confidence has faltered, or frustration is winning over patience. A gentler, steadier approach to the difficulty is called for."
+    }
+  },
+  {
+    "id": 9,
+    "name": "The Hermit",
+    "arcana": "Major",
+    "suit": null,
+    "number": 9,
+    "upright": {
+      "keywords": [
+        "introspection",
+        "solitude",
+        "guidance",
+        "inner search"
+      ],
+      "summary": "A deliberate step back from the noise of the world to find an answer that can only be reached alone. The Hermit's light is small but enough to see the next step."
+    },
+    "reversed": {
+      "keywords": [
+        "isolation",
+        "loneliness",
+        "avoidance"
+      ],
+      "summary": "Solitude has tipped into withdrawal, or reflection is being used to avoid a needed conversation. Reconnection may be overdue."
+    }
+  },
+  {
+    "id": 10,
+    "name": "Wheel of Fortune",
+    "arcana": "Major",
+    "suit": null,
+    "number": 10,
+    "upright": {
+      "keywords": [
+        "change",
+        "cycles",
+        "fate",
+        "turning points"
+      ],
+      "summary": "Life's natural rhythm of rise and fall is turning. The Wheel reminds that circumstances shift, and what feels fixed now is only a moment in a larger cycle."
+    },
+    "reversed": {
+      "keywords": [
+        "resistance to change",
+        "bad luck",
+        "disruption"
+      ],
+      "summary": "Change is being resisted, or a downturn feels unfair and disorienting. The reversed Wheel asks for patience with forces outside one's control."
+    }
+  },
+  {
+    "id": 11,
+    "name": "Justice",
+    "arcana": "Major",
+    "suit": null,
+    "number": 11,
+    "upright": {
+      "keywords": [
+        "fairness",
+        "truth",
+        "accountability",
+        "balance"
+      ],
+      "summary": "A clear-eyed look at cause and effect. Justice represents fairness, honesty, and the natural consequences of past choices coming into view."
+    },
+    "reversed": {
+      "keywords": [
+        "unfairness",
+        "avoidance of truth",
+        "imbalance"
+      ],
+      "summary": "Something feels unresolved or unfair, or accountability is being dodged. The reversed card calls for honest reckoning rather than blame."
+    }
+  },
+  {
+    "id": 12,
+    "name": "The Hanged Man",
+    "arcana": "Major",
+    "suit": null,
+    "number": 12,
+    "upright": {
+      "keywords": [
+        "surrender",
+        "new perspective",
+        "pause",
+        "letting go"
+      ],
+      "summary": "A voluntary pause that reveals a different point of view. The Hanged Man represents the value of surrendering control long enough to see clearly."
+    },
+    "reversed": {
+      "keywords": [
+        "stalling",
+        "resistance",
+        "martyrdom"
+      ],
+      "summary": "Delay has become avoidance, or sacrifice is being made without real purpose. It may be time to act rather than keep waiting."
+    }
+  },
+  {
+    "id": 13,
+    "name": "Death",
+    "arcana": "Major",
+    "suit": null,
+    "number": 13,
+    "upright": {
+      "keywords": [
+        "endings",
+        "transformation",
+        "transition",
+        "release"
+      ],
+      "summary": "A necessary ending that clears space for something new. Death is rarely literal here — it marks the close of one chapter so another can begin."
+    },
+    "reversed": {
+      "keywords": [
+        "resistance to change",
+        "stagnation",
+        "fear of endings"
+      ],
+      "summary": "An ending is being resisted even though it is overdue. Holding on may be prolonging discomfort rather than preventing loss."
+    }
+  },
+  {
+    "id": 14,
+    "name": "Temperance",
+    "arcana": "Major",
+    "suit": null,
+    "number": 14,
+    "upright": {
+      "keywords": [
+        "balance",
+        "moderation",
+        "patience",
+        "integration"
+      ],
+      "summary": "A careful blending of opposites into something workable. Temperance represents patience, moderation, and the quiet art of finding the middle path."
+    },
+    "reversed": {
+      "keywords": [
+        "imbalance",
+        "excess",
+        "impatience"
+      ],
+      "summary": "Things have swung too far in one direction. The reversed card asks for recalibration rather than extremes."
+    }
+  },
+  {
+    "id": 15,
+    "name": "The Devil",
+    "arcana": "Major",
+    "suit": null,
+    "number": 15,
+    "upright": {
+      "keywords": [
+        "attachment",
+        "restriction",
+        "temptation",
+        "shadow"
+      ],
+      "summary": "A bond or pattern that feels heavier than it needs to be. The Devil points to attachments, habits, or fears that limit freedom more than circumstance actually requires."
+    },
+    "reversed": {
+      "keywords": [
+        "release",
+        "reclaiming power",
+        "breaking free"
+      ],
+      "summary": "A limiting pattern is loosening its grip. The reversed Devil marks the beginning of breaking free from something that no longer serves."
+    }
+  },
+  {
+    "id": 16,
+    "name": "The Tower",
+    "arcana": "Major",
+    "suit": null,
+    "number": 16,
+    "upright": {
+      "keywords": [
+        "sudden change",
+        "upheaval",
+        "revelation",
+        "awakening"
+      ],
+      "summary": "A sudden collapse of something that was built on shaky ground. The Tower is disruptive but clarifying — it removes illusions that could not have lasted anyway."
+    },
+    "reversed": {
+      "keywords": [
+        "avoided disaster",
+        "delayed upheaval",
+        "fear of change"
+      ],
+      "summary": "Necessary change is being delayed or feared. The reversed Tower suggests the disruption is coming regardless, and bracing for it may help more than resisting."
+    }
+  },
+  {
+    "id": 17,
+    "name": "The Star",
+    "arcana": "Major",
+    "suit": null,
+    "number": 17,
+    "upright": {
+      "keywords": [
+        "hope",
+        "renewal",
+        "inspiration",
+        "healing"
+      ],
+      "summary": "A quiet return of hope after difficulty. The Star represents healing, faith in the future, and gentle inspiration after a storm has passed."
+    },
+    "reversed": {
+      "keywords": [
+        "despair",
+        "disconnection",
+        "self-doubt"
+      ],
+      "summary": "Hope feels distant, or faith in oneself has been shaken. The reversed Star asks for small acts of self-trust to rebuild what has been lost."
+    }
+  },
+  {
+    "id": 18,
+    "name": "The Moon",
+    "arcana": "Major",
+    "suit": null,
+    "number": 18,
+    "upright": {
+      "keywords": [
+        "uncertainty",
+        "subconscious",
+        "illusion",
+        "intuition"
+      ],
+      "summary": "A path forward that isn't fully visible yet. The Moon represents the space between clarity and confusion, where intuition matters more than certainty."
+    },
+    "reversed": {
+      "keywords": [
+        "clarity emerging",
+        "released fear",
+        "confusion fading"
+      ],
+      "summary": "Confusion is beginning to lift, or a fear is revealing itself as smaller than it seemed. Trust is returning gradually."
+    }
+  },
+  {
+    "id": 19,
+    "name": "The Sun",
+    "arcana": "Major",
+    "suit": null,
+    "number": 19,
+    "upright": {
+      "keywords": [
+        "joy",
+        "success",
+        "vitality",
+        "clarity"
+      ],
+      "summary": "Warmth, clarity, and genuine good fortune. The Sun represents confidence, vitality, and success that feels earned and unclouded."
+    },
+    "reversed": {
+      "keywords": [
+        "temporary setback",
+        "diminished joy",
+        "delayed success"
+      ],
+      "summary": "Joy or success feels muted or delayed rather than absent. The reversed Sun suggests looking for the smaller, quieter wins along the way."
+    }
+  },
+  {
+    "id": 20,
+    "name": "Judgement",
+    "arcana": "Major",
+    "suit": null,
+    "number": 20,
+    "upright": {
+      "keywords": [
+        "reflection",
+        "renewal",
+        "reckoning",
+        "awakening"
+      ],
+      "summary": "A moment of honest self-assessment that leads to renewal. Judgement represents answering an inner call and stepping into a clearer, more accountable version of oneself."
+    },
+    "reversed": {
+      "keywords": [
+        "self-doubt",
+        "avoidance",
+        "harsh self-judgment"
+      ],
+      "summary": "An honest reckoning is being avoided, or self-criticism has become excessive. Compassionate honesty serves better than either extreme."
+    }
+  },
+  {
+    "id": 21,
+    "name": "The World",
+    "arcana": "Major",
+    "suit": null,
+    "number": 21,
+    "upright": {
+      "keywords": [
+        "completion",
+        "fulfillment",
+        "wholeness",
+        "achievement"
+      ],
+      "summary": "A cycle reaching satisfying completion. The World represents wholeness, accomplishment, and the sense of having arrived somewhere meaningful."
+    },
+    "reversed": {
+      "keywords": [
+        "incompletion",
+        "delay",
+        "unfinished business"
+      ],
+      "summary": "Something remains unfinished, or completion is close but not quite there. Patience with the final steps is called for."
+    }
+  },
+  {
+    "id": 22,
+    "name": "Ace of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 1,
+    "upright": {
+      "keywords": [
+        "a pure",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The ace of this suit, tied to emotions, relationships, and intuition, represents a pure, unshaped beginning. Right now, this emotional energy is opening up."
+    },
+    "reversed": {
+      "keywords": [
+        "a",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to a missed or blocked opportunity within emotions, relationships, and intuition. This emotional energy has stalled before it could take root."
+    }
+  },
+  {
+    "id": 23,
+    "name": "Two of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 2,
+    "upright": {
+      "keywords": [
+        "a choice or partnership taking form",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The two of this suit, tied to emotions, relationships, and intuition, represents a choice or partnership taking form. Right now, this emotional energy is coming into balance."
+    },
+    "reversed": {
+      "keywords": [
+        "imbalance",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to imbalance or a stalled decision within emotions, relationships, and intuition. This emotional energy is out of sync."
+    }
+  },
+  {
+    "id": 24,
+    "name": "Three of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 3,
+    "upright": {
+      "keywords": [
+        "growth through connection or collaboration",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The three of this suit, tied to emotions, relationships, and intuition, represents growth through connection or collaboration. Right now, this emotional energy is expanding through others."
+    },
+    "reversed": {
+      "keywords": [
+        "friction",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to friction within a group or plan within emotions, relationships, and intuition. This emotional energy is straining under misalignment."
+    }
+  },
+  {
+    "id": 25,
+    "name": "Four of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 4,
+    "upright": {
+      "keywords": [
+        "a pause to consolidate what's been built",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The four of this suit, tied to emotions, relationships, and intuition, represents a pause to consolidate what's been built. Right now, this emotional energy is being held and stabilized."
+    },
+    "reversed": {
+      "keywords": [
+        "over-caution",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to over-caution or stagnation within emotions, relationships, and intuition. This emotional energy has become too guarded to grow."
+    }
+  },
+  {
+    "id": 26,
+    "name": "Five of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 5,
+    "upright": {
+      "keywords": [
+        "conflict",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The five of this suit, tied to emotions, relationships, and intuition, represents conflict, loss, or a test of resolve. Right now, this emotional energy is being tested."
+    },
+    "reversed": {
+      "keywords": [
+        "recovery",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to recovery after a setback within emotions, relationships, and intuition. This emotional energy is slowly being rebuilt."
+    }
+  },
+  {
+    "id": 27,
+    "name": "Six of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 6,
+    "upright": {
+      "keywords": [
+        "a return to harmony or generosity",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The six of this suit, tied to emotions, relationships, and intuition, represents a return to harmony or generosity. Right now, this emotional energy is being restored."
+    },
+    "reversed": {
+      "keywords": [
+        "an",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to an old pattern resurfacing within emotions, relationships, and intuition. This emotional energy is repeating instead of resolving."
+    }
+  },
+  {
+    "id": 28,
+    "name": "Seven of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 7,
+    "upright": {
+      "keywords": [
+        "a moment of reflection or reassessment",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The seven of this suit, tied to emotions, relationships, and intuition, represents a moment of reflection or reassessment. Right now, this emotional energy calls for a honest reassessment."
+    },
+    "reversed": {
+      "keywords": [
+        "avoidance",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to avoidance or scattered effort within emotions, relationships, and intuition. This emotional energy is being avoided rather than faced."
+    }
+  },
+  {
+    "id": 29,
+    "name": "Eight of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 8,
+    "upright": {
+      "keywords": [
+        "movement",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The eight of this suit, tied to emotions, relationships, and intuition, represents movement, mastery, or a turning point. Right now, this emotional energy is shifting into motion."
+    },
+    "reversed": {
+      "keywords": [
+        "feeling",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to feeling stuck or overextended within emotions, relationships, and intuition. This emotional energy feels stalled despite effort."
+    }
+  },
+  {
+    "id": 30,
+    "name": "Nine of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 9,
+    "upright": {
+      "keywords": [
+        "near-completion",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The nine of this suit, tied to emotions, relationships, and intuition, represents near-completion, tinged with anticipation or worry. Right now, this emotional energy is almost within reach."
+    },
+    "reversed": {
+      "keywords": [
+        "anxiety",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to anxiety about an uncertain outcome within emotions, relationships, and intuition. This emotional energy is clouded by worry."
+    }
+  },
+  {
+    "id": 31,
+    "name": "Ten of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 10,
+    "upright": {
+      "keywords": [
+        "fulfillment",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The ten of this suit, tied to emotions, relationships, and intuition, represents fulfillment, a cycle's natural end. Right now, this emotional energy has reached its full expression."
+    },
+    "reversed": {
+      "keywords": [
+        "a",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to a burden carried past its point within emotions, relationships, and intuition. This emotional energy feels heavier than it should."
+    }
+  },
+  {
+    "id": 32,
+    "name": "Page of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 11,
+    "upright": {
+      "keywords": [
+        "a curious",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The page of this suit, tied to emotions, relationships, and intuition, represents a curious, youthful messenger of new energy. Right now, this emotional energy arrives as fresh curiosity."
+    },
+    "reversed": {
+      "keywords": [
+        "immaturity",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to immaturity or a stalled start within emotions, relationships, and intuition. This emotional energy hasn't yet found its direction."
+    }
+  },
+  {
+    "id": 33,
+    "name": "Knight of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 12,
+    "upright": {
+      "keywords": [
+        "energetic pursuit",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The knight of this suit, tied to emotions, relationships, and intuition, represents energetic pursuit, action, or a quest to prove oneself. Right now, this emotional energy is being chased with real momentum."
+    },
+    "reversed": {
+      "keywords": [
+        "recklessness",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to recklessness or misdirected energy within emotions, relationships, and intuition. This emotional energy is being pushed without a clear aim."
+    }
+  },
+  {
+    "id": 34,
+    "name": "Queen of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 13,
+    "upright": {
+      "keywords": [
+        "mature",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The queen of this suit, tied to emotions, relationships, and intuition, represents mature, nurturing command of the suit's domain. Right now, this emotional energy is held with quiet confidence."
+    },
+    "reversed": {
+      "keywords": [
+        "insecurity",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to insecurity or withheld care within emotions, relationships, and intuition. This emotional energy feels guarded rather than open."
+    }
+  },
+  {
+    "id": 35,
+    "name": "King of Cups",
+    "arcana": "Minor",
+    "suit": "Cups",
+    "number": 14,
+    "upright": {
+      "keywords": [
+        "confident mastery and leadership within the suit's domain",
+        "emotional",
+        "growth"
+      ],
+      "summary": "The king of this suit, tied to emotions, relationships, and intuition, represents confident mastery and leadership within the suit's domain. Right now, this emotional energy is commanded with steady authority."
+    },
+    "reversed": {
+      "keywords": [
+        "control",
+        "emotional",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to control or misused authority within emotions, relationships, and intuition. This emotional energy has tipped into rigidity or excess."
+    }
+  },
+  {
+    "id": 36,
+    "name": "Ace of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 1,
+    "upright": {
+      "keywords": [
+        "a pure",
+        "material",
+        "growth"
+      ],
+      "summary": "The ace of this suit, tied to material security, work, and the body, represents a pure, unshaped beginning. Right now, this material energy is opening up."
+    },
+    "reversed": {
+      "keywords": [
+        "a",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to a missed or blocked opportunity within material security, work, and the body. This material energy has stalled before it could take root."
+    }
+  },
+  {
+    "id": 37,
+    "name": "Two of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 2,
+    "upright": {
+      "keywords": [
+        "a choice or partnership taking form",
+        "material",
+        "growth"
+      ],
+      "summary": "The two of this suit, tied to material security, work, and the body, represents a choice or partnership taking form. Right now, this material energy is coming into balance."
+    },
+    "reversed": {
+      "keywords": [
+        "imbalance",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to imbalance or a stalled decision within material security, work, and the body. This material energy is out of sync."
+    }
+  },
+  {
+    "id": 38,
+    "name": "Three of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 3,
+    "upright": {
+      "keywords": [
+        "growth through connection or collaboration",
+        "material",
+        "growth"
+      ],
+      "summary": "The three of this suit, tied to material security, work, and the body, represents growth through connection or collaboration. Right now, this material energy is expanding through others."
+    },
+    "reversed": {
+      "keywords": [
+        "friction",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to friction within a group or plan within material security, work, and the body. This material energy is straining under misalignment."
+    }
+  },
+  {
+    "id": 39,
+    "name": "Four of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 4,
+    "upright": {
+      "keywords": [
+        "a pause to consolidate what's been built",
+        "material",
+        "growth"
+      ],
+      "summary": "The four of this suit, tied to material security, work, and the body, represents a pause to consolidate what's been built. Right now, this material energy is being held and stabilized."
+    },
+    "reversed": {
+      "keywords": [
+        "over-caution",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to over-caution or stagnation within material security, work, and the body. This material energy has become too guarded to grow."
+    }
+  },
+  {
+    "id": 40,
+    "name": "Five of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 5,
+    "upright": {
+      "keywords": [
+        "conflict",
+        "material",
+        "growth"
+      ],
+      "summary": "The five of this suit, tied to material security, work, and the body, represents conflict, loss, or a test of resolve. Right now, this material energy is being tested."
+    },
+    "reversed": {
+      "keywords": [
+        "recovery",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to recovery after a setback within material security, work, and the body. This material energy is slowly being rebuilt."
+    }
+  },
+  {
+    "id": 41,
+    "name": "Six of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 6,
+    "upright": {
+      "keywords": [
+        "a return to harmony or generosity",
+        "material",
+        "growth"
+      ],
+      "summary": "The six of this suit, tied to material security, work, and the body, represents a return to harmony or generosity. Right now, this material energy is being restored."
+    },
+    "reversed": {
+      "keywords": [
+        "an",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to an old pattern resurfacing within material security, work, and the body. This material energy is repeating instead of resolving."
+    }
+  },
+  {
+    "id": 42,
+    "name": "Seven of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 7,
+    "upright": {
+      "keywords": [
+        "a moment of reflection or reassessment",
+        "material",
+        "growth"
+      ],
+      "summary": "The seven of this suit, tied to material security, work, and the body, represents a moment of reflection or reassessment. Right now, this material energy calls for a honest reassessment."
+    },
+    "reversed": {
+      "keywords": [
+        "avoidance",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to avoidance or scattered effort within material security, work, and the body. This material energy is being avoided rather than faced."
+    }
+  },
+  {
+    "id": 43,
+    "name": "Eight of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 8,
+    "upright": {
+      "keywords": [
+        "movement",
+        "material",
+        "growth"
+      ],
+      "summary": "The eight of this suit, tied to material security, work, and the body, represents movement, mastery, or a turning point. Right now, this material energy is shifting into motion."
+    },
+    "reversed": {
+      "keywords": [
+        "feeling",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to feeling stuck or overextended within material security, work, and the body. This material energy feels stalled despite effort."
+    }
+  },
+  {
+    "id": 44,
+    "name": "Nine of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 9,
+    "upright": {
+      "keywords": [
+        "near-completion",
+        "material",
+        "growth"
+      ],
+      "summary": "The nine of this suit, tied to material security, work, and the body, represents near-completion, tinged with anticipation or worry. Right now, this material energy is almost within reach."
+    },
+    "reversed": {
+      "keywords": [
+        "anxiety",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to anxiety about an uncertain outcome within material security, work, and the body. This material energy is clouded by worry."
+    }
+  },
+  {
+    "id": 45,
+    "name": "Ten of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 10,
+    "upright": {
+      "keywords": [
+        "fulfillment",
+        "material",
+        "growth"
+      ],
+      "summary": "The ten of this suit, tied to material security, work, and the body, represents fulfillment, a cycle's natural end. Right now, this material energy has reached its full expression."
+    },
+    "reversed": {
+      "keywords": [
+        "a",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to a burden carried past its point within material security, work, and the body. This material energy feels heavier than it should."
+    }
+  },
+  {
+    "id": 46,
+    "name": "Page of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 11,
+    "upright": {
+      "keywords": [
+        "a curious",
+        "material",
+        "growth"
+      ],
+      "summary": "The page of this suit, tied to material security, work, and the body, represents a curious, youthful messenger of new energy. Right now, this material energy arrives as fresh curiosity."
+    },
+    "reversed": {
+      "keywords": [
+        "immaturity",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to immaturity or a stalled start within material security, work, and the body. This material energy hasn't yet found its direction."
+    }
+  },
+  {
+    "id": 47,
+    "name": "Knight of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 12,
+    "upright": {
+      "keywords": [
+        "energetic pursuit",
+        "material",
+        "growth"
+      ],
+      "summary": "The knight of this suit, tied to material security, work, and the body, represents energetic pursuit, action, or a quest to prove oneself. Right now, this material energy is being chased with real momentum."
+    },
+    "reversed": {
+      "keywords": [
+        "recklessness",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to recklessness or misdirected energy within material security, work, and the body. This material energy is being pushed without a clear aim."
+    }
+  },
+  {
+    "id": 48,
+    "name": "Queen of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 13,
+    "upright": {
+      "keywords": [
+        "mature",
+        "material",
+        "growth"
+      ],
+      "summary": "The queen of this suit, tied to material security, work, and the body, represents mature, nurturing command of the suit's domain. Right now, this material energy is held with quiet confidence."
+    },
+    "reversed": {
+      "keywords": [
+        "insecurity",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to insecurity or withheld care within material security, work, and the body. This material energy feels guarded rather than open."
+    }
+  },
+  {
+    "id": 49,
+    "name": "King of Pentacles",
+    "arcana": "Minor",
+    "suit": "Pentacles",
+    "number": 14,
+    "upright": {
+      "keywords": [
+        "confident mastery and leadership within the suit's domain",
+        "material",
+        "growth"
+      ],
+      "summary": "The king of this suit, tied to material security, work, and the body, represents confident mastery and leadership within the suit's domain. Right now, this material energy is commanded with steady authority."
+    },
+    "reversed": {
+      "keywords": [
+        "control",
+        "material",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to control or misused authority within material security, work, and the body. This material energy has tipped into rigidity or excess."
+    }
+  },
+  {
+    "id": 50,
+    "name": "Ace of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 1,
+    "upright": {
+      "keywords": [
+        "a pure",
+        "creative",
+        "growth"
+      ],
+      "summary": "The ace of this suit, tied to passion, ambition, and creative energy, represents a pure, unshaped beginning. Right now, this creative energy is opening up."
+    },
+    "reversed": {
+      "keywords": [
+        "a",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to a missed or blocked opportunity within passion, ambition, and creative energy. This creative energy has stalled before it could take root."
+    }
+  },
+  {
+    "id": 51,
+    "name": "Two of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 2,
+    "upright": {
+      "keywords": [
+        "a choice or partnership taking form",
+        "creative",
+        "growth"
+      ],
+      "summary": "The two of this suit, tied to passion, ambition, and creative energy, represents a choice or partnership taking form. Right now, this creative energy is coming into balance."
+    },
+    "reversed": {
+      "keywords": [
+        "imbalance",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to imbalance or a stalled decision within passion, ambition, and creative energy. This creative energy is out of sync."
+    }
+  },
+  {
+    "id": 52,
+    "name": "Three of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 3,
+    "upright": {
+      "keywords": [
+        "growth through connection or collaboration",
+        "creative",
+        "growth"
+      ],
+      "summary": "The three of this suit, tied to passion, ambition, and creative energy, represents growth through connection or collaboration. Right now, this creative energy is expanding through others."
+    },
+    "reversed": {
+      "keywords": [
+        "friction",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to friction within a group or plan within passion, ambition, and creative energy. This creative energy is straining under misalignment."
+    }
+  },
+  {
+    "id": 53,
+    "name": "Four of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 4,
+    "upright": {
+      "keywords": [
+        "a pause to consolidate what's been built",
+        "creative",
+        "growth"
+      ],
+      "summary": "The four of this suit, tied to passion, ambition, and creative energy, represents a pause to consolidate what's been built. Right now, this creative energy is being held and stabilized."
+    },
+    "reversed": {
+      "keywords": [
+        "over-caution",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to over-caution or stagnation within passion, ambition, and creative energy. This creative energy has become too guarded to grow."
+    }
+  },
+  {
+    "id": 54,
+    "name": "Five of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 5,
+    "upright": {
+      "keywords": [
+        "conflict",
+        "creative",
+        "growth"
+      ],
+      "summary": "The five of this suit, tied to passion, ambition, and creative energy, represents conflict, loss, or a test of resolve. Right now, this creative energy is being tested."
+    },
+    "reversed": {
+      "keywords": [
+        "recovery",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to recovery after a setback within passion, ambition, and creative energy. This creative energy is slowly being rebuilt."
+    }
+  },
+  {
+    "id": 55,
+    "name": "Six of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 6,
+    "upright": {
+      "keywords": [
+        "a return to harmony or generosity",
+        "creative",
+        "growth"
+      ],
+      "summary": "The six of this suit, tied to passion, ambition, and creative energy, represents a return to harmony or generosity. Right now, this creative energy is being restored."
+    },
+    "reversed": {
+      "keywords": [
+        "an",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to an old pattern resurfacing within passion, ambition, and creative energy. This creative energy is repeating instead of resolving."
+    }
+  },
+  {
+    "id": 56,
+    "name": "Seven of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 7,
+    "upright": {
+      "keywords": [
+        "a moment of reflection or reassessment",
+        "creative",
+        "growth"
+      ],
+      "summary": "The seven of this suit, tied to passion, ambition, and creative energy, represents a moment of reflection or reassessment. Right now, this creative energy calls for a honest reassessment."
+    },
+    "reversed": {
+      "keywords": [
+        "avoidance",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to avoidance or scattered effort within passion, ambition, and creative energy. This creative energy is being avoided rather than faced."
+    }
+  },
+  {
+    "id": 57,
+    "name": "Eight of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 8,
+    "upright": {
+      "keywords": [
+        "movement",
+        "creative",
+        "growth"
+      ],
+      "summary": "The eight of this suit, tied to passion, ambition, and creative energy, represents movement, mastery, or a turning point. Right now, this creative energy is shifting into motion."
+    },
+    "reversed": {
+      "keywords": [
+        "feeling",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to feeling stuck or overextended within passion, ambition, and creative energy. This creative energy feels stalled despite effort."
+    }
+  },
+  {
+    "id": 58,
+    "name": "Nine of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 9,
+    "upright": {
+      "keywords": [
+        "near-completion",
+        "creative",
+        "growth"
+      ],
+      "summary": "The nine of this suit, tied to passion, ambition, and creative energy, represents near-completion, tinged with anticipation or worry. Right now, this creative energy is almost within reach."
+    },
+    "reversed": {
+      "keywords": [
+        "anxiety",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to anxiety about an uncertain outcome within passion, ambition, and creative energy. This creative energy is clouded by worry."
+    }
+  },
+  {
+    "id": 59,
+    "name": "Ten of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 10,
+    "upright": {
+      "keywords": [
+        "fulfillment",
+        "creative",
+        "growth"
+      ],
+      "summary": "The ten of this suit, tied to passion, ambition, and creative energy, represents fulfillment, a cycle's natural end. Right now, this creative energy has reached its full expression."
+    },
+    "reversed": {
+      "keywords": [
+        "a",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to a burden carried past its point within passion, ambition, and creative energy. This creative energy feels heavier than it should."
+    }
+  },
+  {
+    "id": 60,
+    "name": "Page of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 11,
+    "upright": {
+      "keywords": [
+        "a curious",
+        "creative",
+        "growth"
+      ],
+      "summary": "The page of this suit, tied to passion, ambition, and creative energy, represents a curious, youthful messenger of new energy. Right now, this creative energy arrives as fresh curiosity."
+    },
+    "reversed": {
+      "keywords": [
+        "immaturity",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to immaturity or a stalled start within passion, ambition, and creative energy. This creative energy hasn't yet found its direction."
+    }
+  },
+  {
+    "id": 61,
+    "name": "Knight of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 12,
+    "upright": {
+      "keywords": [
+        "energetic pursuit",
+        "creative",
+        "growth"
+      ],
+      "summary": "The knight of this suit, tied to passion, ambition, and creative energy, represents energetic pursuit, action, or a quest to prove oneself. Right now, this creative energy is being chased with real momentum."
+    },
+    "reversed": {
+      "keywords": [
+        "recklessness",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to recklessness or misdirected energy within passion, ambition, and creative energy. This creative energy is being pushed without a clear aim."
+    }
+  },
+  {
+    "id": 62,
+    "name": "Queen of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 13,
+    "upright": {
+      "keywords": [
+        "mature",
+        "creative",
+        "growth"
+      ],
+      "summary": "The queen of this suit, tied to passion, ambition, and creative energy, represents mature, nurturing command of the suit's domain. Right now, this creative energy is held with quiet confidence."
+    },
+    "reversed": {
+      "keywords": [
+        "insecurity",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to insecurity or withheld care within passion, ambition, and creative energy. This creative energy feels guarded rather than open."
+    }
+  },
+  {
+    "id": 63,
+    "name": "King of Wands",
+    "arcana": "Minor",
+    "suit": "Wands",
+    "number": 14,
+    "upright": {
+      "keywords": [
+        "confident mastery and leadership within the suit's domain",
+        "creative",
+        "growth"
+      ],
+      "summary": "The king of this suit, tied to passion, ambition, and creative energy, represents confident mastery and leadership within the suit's domain. Right now, this creative energy is commanded with steady authority."
+    },
+    "reversed": {
+      "keywords": [
+        "control",
+        "creative",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to control or misused authority within passion, ambition, and creative energy. This creative energy has tipped into rigidity or excess."
+    }
+  },
+  {
+    "id": 64,
+    "name": "Ace of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 1,
+    "upright": {
+      "keywords": [
+        "a pure",
+        "mental",
+        "growth"
+      ],
+      "summary": "The ace of this suit, tied to thought, conflict, and truth, represents a pure, unshaped beginning. Right now, this mental energy is opening up."
+    },
+    "reversed": {
+      "keywords": [
+        "a",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to a missed or blocked opportunity within thought, conflict, and truth. This mental energy has stalled before it could take root."
+    }
+  },
+  {
+    "id": 65,
+    "name": "Two of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 2,
+    "upright": {
+      "keywords": [
+        "a choice or partnership taking form",
+        "mental",
+        "growth"
+      ],
+      "summary": "The two of this suit, tied to thought, conflict, and truth, represents a choice or partnership taking form. Right now, this mental energy is coming into balance."
+    },
+    "reversed": {
+      "keywords": [
+        "imbalance",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to imbalance or a stalled decision within thought, conflict, and truth. This mental energy is out of sync."
+    }
+  },
+  {
+    "id": 66,
+    "name": "Three of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 3,
+    "upright": {
+      "keywords": [
+        "growth through connection or collaboration",
+        "mental",
+        "growth"
+      ],
+      "summary": "The three of this suit, tied to thought, conflict, and truth, represents growth through connection or collaboration. Right now, this mental energy is expanding through others."
+    },
+    "reversed": {
+      "keywords": [
+        "friction",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to friction within a group or plan within thought, conflict, and truth. This mental energy is straining under misalignment."
+    }
+  },
+  {
+    "id": 67,
+    "name": "Four of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 4,
+    "upright": {
+      "keywords": [
+        "a pause to consolidate what's been built",
+        "mental",
+        "growth"
+      ],
+      "summary": "The four of this suit, tied to thought, conflict, and truth, represents a pause to consolidate what's been built. Right now, this mental energy is being held and stabilized."
+    },
+    "reversed": {
+      "keywords": [
+        "over-caution",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to over-caution or stagnation within thought, conflict, and truth. This mental energy has become too guarded to grow."
+    }
+  },
+  {
+    "id": 68,
+    "name": "Five of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 5,
+    "upright": {
+      "keywords": [
+        "conflict",
+        "mental",
+        "growth"
+      ],
+      "summary": "The five of this suit, tied to thought, conflict, and truth, represents conflict, loss, or a test of resolve. Right now, this mental energy is being tested."
+    },
+    "reversed": {
+      "keywords": [
+        "recovery",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to recovery after a setback within thought, conflict, and truth. This mental energy is slowly being rebuilt."
+    }
+  },
+  {
+    "id": 69,
+    "name": "Six of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 6,
+    "upright": {
+      "keywords": [
+        "a return to harmony or generosity",
+        "mental",
+        "growth"
+      ],
+      "summary": "The six of this suit, tied to thought, conflict, and truth, represents a return to harmony or generosity. Right now, this mental energy is being restored."
+    },
+    "reversed": {
+      "keywords": [
+        "an",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to an old pattern resurfacing within thought, conflict, and truth. This mental energy is repeating instead of resolving."
+    }
+  },
+  {
+    "id": 70,
+    "name": "Seven of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 7,
+    "upright": {
+      "keywords": [
+        "a moment of reflection or reassessment",
+        "mental",
+        "growth"
+      ],
+      "summary": "The seven of this suit, tied to thought, conflict, and truth, represents a moment of reflection or reassessment. Right now, this mental energy calls for a honest reassessment."
+    },
+    "reversed": {
+      "keywords": [
+        "avoidance",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to avoidance or scattered effort within thought, conflict, and truth. This mental energy is being avoided rather than faced."
+    }
+  },
+  {
+    "id": 71,
+    "name": "Eight of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 8,
+    "upright": {
+      "keywords": [
+        "movement",
+        "mental",
+        "growth"
+      ],
+      "summary": "The eight of this suit, tied to thought, conflict, and truth, represents movement, mastery, or a turning point. Right now, this mental energy is shifting into motion."
+    },
+    "reversed": {
+      "keywords": [
+        "feeling",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to feeling stuck or overextended within thought, conflict, and truth. This mental energy feels stalled despite effort."
+    }
+  },
+  {
+    "id": 72,
+    "name": "Nine of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 9,
+    "upright": {
+      "keywords": [
+        "near-completion",
+        "mental",
+        "growth"
+      ],
+      "summary": "The nine of this suit, tied to thought, conflict, and truth, represents near-completion, tinged with anticipation or worry. Right now, this mental energy is almost within reach."
+    },
+    "reversed": {
+      "keywords": [
+        "anxiety",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to anxiety about an uncertain outcome within thought, conflict, and truth. This mental energy is clouded by worry."
+    }
+  },
+  {
+    "id": 73,
+    "name": "Ten of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 10,
+    "upright": {
+      "keywords": [
+        "fulfillment",
+        "mental",
+        "growth"
+      ],
+      "summary": "The ten of this suit, tied to thought, conflict, and truth, represents fulfillment, a cycle's natural end. Right now, this mental energy has reached its full expression."
+    },
+    "reversed": {
+      "keywords": [
+        "a",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to a burden carried past its point within thought, conflict, and truth. This mental energy feels heavier than it should."
+    }
+  },
+  {
+    "id": 74,
+    "name": "Page of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 11,
+    "upright": {
+      "keywords": [
+        "a curious",
+        "mental",
+        "growth"
+      ],
+      "summary": "The page of this suit, tied to thought, conflict, and truth, represents a curious, youthful messenger of new energy. Right now, this mental energy arrives as fresh curiosity."
+    },
+    "reversed": {
+      "keywords": [
+        "immaturity",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to immaturity or a stalled start within thought, conflict, and truth. This mental energy hasn't yet found its direction."
+    }
+  },
+  {
+    "id": 75,
+    "name": "Knight of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 12,
+    "upright": {
+      "keywords": [
+        "energetic pursuit",
+        "mental",
+        "growth"
+      ],
+      "summary": "The knight of this suit, tied to thought, conflict, and truth, represents energetic pursuit, action, or a quest to prove oneself. Right now, this mental energy is being chased with real momentum."
+    },
+    "reversed": {
+      "keywords": [
+        "recklessness",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to recklessness or misdirected energy within thought, conflict, and truth. This mental energy is being pushed without a clear aim."
+    }
+  },
+  {
+    "id": 76,
+    "name": "Queen of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 13,
+    "upright": {
+      "keywords": [
+        "mature",
+        "mental",
+        "growth"
+      ],
+      "summary": "The queen of this suit, tied to thought, conflict, and truth, represents mature, nurturing command of the suit's domain. Right now, this mental energy is held with quiet confidence."
+    },
+    "reversed": {
+      "keywords": [
+        "insecurity",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to insecurity or withheld care within thought, conflict, and truth. This mental energy feels guarded rather than open."
+    }
+  },
+  {
+    "id": 77,
+    "name": "King of Swords",
+    "arcana": "Minor",
+    "suit": "Swords",
+    "number": 14,
+    "upright": {
+      "keywords": [
+        "confident mastery and leadership within the suit's domain",
+        "mental",
+        "growth"
+      ],
+      "summary": "The king of this suit, tied to thought, conflict, and truth, represents confident mastery and leadership within the suit's domain. Right now, this mental energy is commanded with steady authority."
+    },
+    "reversed": {
+      "keywords": [
+        "control",
+        "mental",
+        "friction"
+      ],
+      "summary": "Reversed, this card points to control or misused authority within thought, conflict, and truth. This mental energy has tipped into rigidity or excess."
+    }
+  }
+]

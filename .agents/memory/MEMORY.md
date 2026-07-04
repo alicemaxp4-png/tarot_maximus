@@ -1,0 +1,2 @@
+- [Vite stale dep pre-bundle causing "Invalid hook call"](vite-stale-optimize-deps.md) — after HMR/dep changes, clear `<artifact>/node_modules/.vite` and restart before assuming a real duplicate-React bug.
+- [Artifact workflows vs hand-created workflows](artifact-managed-workflows.md) — don't create workflows manually with configureWorkflow for artifacts; use the pre-existing `artifacts/<name>: <service>` ones or they'll miss injected env vars.
